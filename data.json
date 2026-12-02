@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T08:47:18.061675+00:00",
+  "generated": "2026-12-02T16:47:17.326416+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -12265,20 +12265,6 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6716132267413475710",
-      "link": null
-    },
-    {
-      "tail": "N955JX",
-      "type": "EMB 145",
-      "location": "FXE",
-      "date": "2026-11-25",
-      "tech": "Angel Guiner Francois",
-      "ron": 1,
-      "IC": 0,
-      "EC": 0,
-      "CE": 0,
-      "biohazard": 0,
-      "subId": "_6716132837412388095",
       "link": null
     },
     {
