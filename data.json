@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T05:47:40.480530+00:00",
+  "generated": "2026-12-02T08:47:18.061675+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -449,7 +449,7 @@
       "tail": "N940JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-11-28",
+      "lastService": "2026-11-30",
       "lastIC": "2026-11-05",
       "lastEC": "2026-09-21",
       "lastCE": "2026-10-19",
@@ -629,7 +629,7 @@
       "tail": "N963JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-11-28",
+      "lastService": "2026-11-30",
       "lastIC": "2026-11-15",
       "lastEC": "2026-10-20",
       "lastCE": "2026-09-20",
@@ -12825,6 +12825,34 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6719975545753328299",
+      "link": null
+    },
+    {
+      "tail": "N940JX",
+      "type": "EMB 145",
+      "location": "FXE",
+      "date": "2026-11-30",
+      "tech": "Angel Guiner Francois",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6720089257417224108",
+      "link": null
+    },
+    {
+      "tail": "N963JX",
+      "type": "EMB 145",
+      "location": "FXE",
+      "date": "2026-11-30",
+      "tech": "Angel Guiner Francois",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6720089617417909159",
       "link": null
     }
   ],
