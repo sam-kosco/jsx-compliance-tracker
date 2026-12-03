@@ -144,9 +144,13 @@ Distro membership for `jsx.requests@foxtrotaviation.com` is managed in Microsoft
 > report: a styled per-tail workbook ("JSX-FoxTrot Compliance
 > MM-DD-YYYY.xlsx", green/yellow/red per service window, Type + Station
 > columns, IC/EC shown as ID/ED) emailed from foxtrot.automation@.
-> **Recipients are INTERNAL ONLY by design** (Sam, 2026-10-05): Sam,
+> **Daily recipients are INTERNAL ONLY by design** (Sam, 2026-10-05): Sam,
 > Daniel DiGiambattista, Chris Stump, Anthony Pentz — `EMAIL_LIST` at the
-> top of the script; JSX client staff use the dashboard instead. Fired by
+> top of the script; JSX client staff use the dashboard instead.
+> **Exception (Sam, 2026-12-03): on Mondays** (Eastern, same clock as
+> `report_date`) the send also includes the JSX client contacts in
+> `MONDAY_ONLY_LIST` — Devin Burns and Ty Burton. `RECIPIENTS_OVERRIDE`
+> bypasses both lists. Fired by
 > the platform dispatcher at **9:09 AM ET daily** (Monitoring/
 > schedules.json; no native cron). The workflow deliberately does NOT
 > re-run `generate_data.py` — that script also sends request-fulfillment

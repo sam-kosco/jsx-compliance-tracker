@@ -44,8 +44,8 @@ from zoneinfo import ZoneInfo
 
 # ─────────────────────────────────────────────
 # RECIPIENTS — edit this list to change who gets the daily report
-# (internal only by design — Sam, 2026-10-05; JSX client staff use the
-# password-gated dashboard / platform proxy instead)
+# (daily list is internal only — Sam, 2026-10-05; JSX client staff use the
+# password-gated dashboard / platform proxy, plus the Monday send below)
 # ─────────────────────────────────────────────
 
 EMAIL_LIST = [
@@ -53,6 +53,13 @@ EMAIL_LIST = [
     "daniel.digiambattista@foxtrotaviation.com",
     "chris.stump@foxtrotaviation.com",
     "anthony.pentz@foxtrotaviation.com",
+]
+
+# JSX client staff receive the report once a week, on the Monday send
+# (Sam, 2026-12-03). Weekday is evaluated in Eastern, same as report_date.
+MONDAY_ONLY_LIST = [
+    "Devin.burns@jsx.com",
+    "ty.burton@jsx.com",
 ]
 
 SENDER = "foxtrot.automation@foxtrotaviation.com"
@@ -315,7 +322,13 @@ if __name__ == "__main__":
         sys.exit(0)
 
     override = os.environ.get("RECIPIENTS_OVERRIDE", "").strip()
-    recipients = [a.strip() for a in override.split(",") if a.strip()] or EMAIL_LIST
+    recipients = [a.strip() for a in override.split(",") if a.strip()]
+    if not recipients:
+        recipients = list(EMAIL_LIST)
+        if report_date.weekday() == 0:  # Monday (Eastern)
+            recipients += MONDAY_ONLY_LIST
+            print(f"  Monday — including JSX client recipients: "
+                  f"{', '.join(MONDAY_ONLY_LIST)}")
 
     token = get_token()
     send_report(token, recipients, out_path, filename, report_date, counts, planes, generated)
