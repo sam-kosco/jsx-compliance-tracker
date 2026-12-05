@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T06:47:50.756223+00:00",
+  "generated": "2026-12-05T19:48:08.116088+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -173,11 +173,11 @@
       "tail": "N261JX",
       "type": "EMB 135",
       "station": "BUR/SNA",
-      "lastService": "2026-10-28",
-      "lastIC": "2026-10-28",
+      "lastService": "2026-12-04",
+      "lastIC": "2026-12-04",
       "lastEC": "2026-10-23",
       "lastCE": "2026-10-06",
-      "IC": -8,
+      "IC": 29,
       "EC": 47,
       "CE": 30
     },
@@ -317,24 +317,24 @@
       "tail": "N918JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-11-30",
+      "lastService": "2026-12-04",
       "lastIC": "2026-11-06",
-      "lastEC": "2026-07-20",
+      "lastEC": "2026-12-04",
       "lastCE": "2026-11-03",
       "IC": 1,
-      "EC": -48,
+      "EC": 89,
       "CE": 58
     },
     {
       "tail": "N919JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-11-25",
+      "lastService": "2026-12-02",
       "lastIC": "2026-11-06",
-      "lastEC": "2026-07-14",
+      "lastEC": "2026-12-02",
       "lastCE": "2026-10-30",
       "IC": 1,
-      "EC": -54,
+      "EC": 87,
       "CE": 54
     },
     {
@@ -13245,6 +13245,48 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6722602238716804618",
+      "link": null
+    },
+    {
+      "tail": "N919JX",
+      "type": "EMB 145",
+      "location": "SCF",
+      "date": "2026-12-02",
+      "tech": "Briza Garibay",
+      "ron": 0,
+      "IC": 0,
+      "EC": 1,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6723081887316831029",
+      "link": null
+    },
+    {
+      "tail": "N918JX",
+      "type": "EMB 145",
+      "location": "SCF",
+      "date": "2026-12-04",
+      "tech": "Briza Garibay",
+      "ron": 0,
+      "IC": 0,
+      "EC": 1,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6723082257313358687",
+      "link": null
+    },
+    {
+      "tail": "N261JX",
+      "type": "EMB 135",
+      "location": "SCF",
+      "date": "2026-12-04",
+      "tech": "Briza Garibay",
+      "ron": 0,
+      "IC": 1,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6723082517311668900",
       "link": null
     }
   ],
