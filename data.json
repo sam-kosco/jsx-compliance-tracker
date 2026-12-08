@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T06:47:55.748838+00:00",
+  "generated": "2026-12-08T12:48:01.705428+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -13623,6 +13623,20 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6725194034756854963",
+      "link": null
+    },
+    {
+      "tail": "N917JX",
+      "type": "EMB 145",
+      "location": "TEB",
+      "date": "2026-12-07",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6725427706416552227",
       "link": null
     }
   ],
