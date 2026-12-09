@@ -53,6 +53,7 @@ EMAIL_LIST = [
     "daniel.digiambattista@foxtrotaviation.com",
     "chris.stump@foxtrotaviation.com",
     "anthony.pentz@foxtrotaviation.com",
+    "andrew.walsh@foxtrotaviation.com",
 ]
 
 # JSX client staff receive the report once a week, on the Monday send
