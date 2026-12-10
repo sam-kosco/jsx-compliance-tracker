@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T07:48:11.431921+00:00",
+  "generated": "2026-12-10T08:48:10.110950+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -17,11 +17,11 @@
       "tail": "N242JX",
       "type": "EMB 145",
       "station": "SCF/BUR",
-      "lastService": "2026-11-06",
-      "lastIC": "2026-11-06",
+      "lastService": "2026-12-09",
+      "lastIC": "2026-12-09",
       "lastEC": "2026-08-21",
       "lastCE": "2026-11-06",
-      "IC": -4,
+      "IC": 29,
       "EC": -21,
       "CE": 56
     },
@@ -13845,6 +13845,20 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6726958115751899970",
+      "link": null
+    },
+    {
+      "tail": "N242JX",
+      "type": "EMB 145",
+      "location": "LAS",
+      "date": "2026-12-09",
+      "tech": "Krissy Goodson",
+      "ron": 0,
+      "IC": 1,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6727008254312720114",
       "link": null
     }
   ],
