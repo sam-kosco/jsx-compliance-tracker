@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T18:48:04.875455+00:00",
+  "generated": "2026-12-10T23:47:55.862716+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -252,6 +252,54 @@
       "IC": 9,
       "EC": 49,
       "CE": 53
+    },
+    {
+      "tail": "N401JX",
+      "type": "ATR",
+      "station": "BUR/SNA",
+      "lastService": "2026-11-05",
+      "lastIC": "2026-10-28",
+      "lastEC": "2026-11-05",
+      "lastCE": "2026-11-05",
+      "IC": -13,
+      "EC": 55,
+      "CE": 55
+    },
+    {
+      "tail": "N402JX",
+      "type": "ATR",
+      "station": "",
+      "lastService": "2026-11-17",
+      "lastIC": "2026-11-17",
+      "lastEC": "2026-11-17",
+      "lastCE": "2026-10-20",
+      "IC": 7,
+      "EC": 67,
+      "CE": 39
+    },
+    {
+      "tail": "N405SV",
+      "type": "ATR",
+      "station": "",
+      "lastService": "2026-11-19",
+      "lastIC": "2026-11-19",
+      "lastEC": "2026-11-19",
+      "lastCE": "2026-11-19",
+      "IC": 9,
+      "EC": 69,
+      "CE": 69
+    },
+    {
+      "tail": "N800JX",
+      "type": "ATR",
+      "station": "",
+      "lastService": "2026-11-19",
+      "lastIC": "2026-11-19",
+      "lastEC": "2026-11-19",
+      "lastCE": "2026-11-19",
+      "IC": 9,
+      "EC": 69,
+      "CE": 69
     },
     {
       "tail": "N912JX",
@@ -648,42 +696,6 @@
       "IC": 5,
       "EC": 39,
       "CE": 9
-    },
-    {
-      "tail": "N402JX",
-      "type": "ATR",
-      "station": "",
-      "lastService": "2026-11-17",
-      "lastIC": "2026-11-17",
-      "lastEC": "2026-11-17",
-      "lastCE": "2026-10-20",
-      "IC": 7,
-      "EC": 67,
-      "CE": 39
-    },
-    {
-      "tail": "N405SV",
-      "type": "ATR",
-      "station": "",
-      "lastService": "2026-11-19",
-      "lastIC": "2026-11-19",
-      "lastEC": "2026-11-19",
-      "lastCE": "2026-11-19",
-      "IC": 9,
-      "EC": 69,
-      "CE": 69
-    },
-    {
-      "tail": "N800JX",
-      "type": "ATR",
-      "station": "",
-      "lastService": "2026-11-19",
-      "lastIC": "2026-11-19",
-      "lastEC": "2026-11-19",
-      "lastCE": "2026-11-19",
-      "IC": 9,
-      "EC": 69,
-      "CE": 69
     }
   ],
   "debriefs": [
