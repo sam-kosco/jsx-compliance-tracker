@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T03:47:32.057859+00:00",
+  "generated": "2026-12-11T05:47:44.950255+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -365,13 +365,13 @@
       "tail": "N917JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-12-07",
+      "lastService": "2026-12-10",
       "lastIC": "2026-10-15",
       "lastEC": "2026-10-15",
-      "lastCE": "2026-05-22",
+      "lastCE": "2026-12-10",
       "IC": -27,
       "EC": 33,
-      "CE": -113
+      "CE": 89
     },
     {
       "tail": "N918JX",
@@ -425,7 +425,7 @@
       "tail": "N928JX",
       "type": "EMB 145",
       "station": "HPN",
-      "lastService": "2026-11-16",
+      "lastService": "2026-12-10",
       "lastIC": "2026-11-06",
       "lastEC": "2026-11-11",
       "lastCE": "2026-07-15",
@@ -449,7 +449,7 @@
       "tail": "N932JX",
       "type": "EMB 145",
       "station": "DAL/SNA",
-      "lastService": "2026-12-09",
+      "lastService": "2026-12-10",
       "lastIC": "2026-12-08",
       "lastEC": "2026-11-16",
       "lastCE": "2026-10-04",
@@ -13969,6 +13969,48 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6727694094811303300",
+      "link": null
+    },
+    {
+      "tail": "N917JX",
+      "type": "EMB 145",
+      "location": "TEB",
+      "date": "2026-12-10",
+      "tech": "Karla Gattorno Machado",
+      "ron": 0,
+      "IC": 0,
+      "EC": 0,
+      "CE": 1,
+      "biohazard": 0,
+      "subId": "_6727763215758471653",
+      "link": null
+    },
+    {
+      "tail": "N932JX",
+      "type": "EMB 145",
+      "location": "TEB",
+      "date": "2026-12-10",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6727763854756704310",
+      "link": null
+    },
+    {
+      "tail": "N928JX",
+      "type": "EMB 145",
+      "location": "TEB",
+      "date": "2026-12-10",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6727764414757216986",
       "link": null
     }
   ],
