@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T16:47:59.113794+00:00",
+  "generated": "2026-12-11T17:47:25.354790+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -89,11 +89,11 @@
       "tail": "N253JX",
       "type": "EMB 135",
       "station": "SCF/BUR",
-      "lastService": "2026-12-08",
-      "lastIC": "2026-12-08",
+      "lastService": "2026-12-10",
+      "lastIC": "2026-12-10",
       "lastEC": "2026-10-19",
       "lastCE": "2026-10-19",
-      "IC": 27,
+      "IC": 29,
       "EC": 37,
       "CE": 37
     },
@@ -101,12 +101,12 @@
       "tail": "N254JX",
       "type": "EMB 135",
       "station": "BUR/SNA",
-      "lastService": "2026-11-30",
+      "lastService": "2026-12-10",
       "lastIC": "2026-11-30",
-      "lastEC": "2026-05-27",
+      "lastEC": "2026-12-10",
       "lastCE": "2026-10-29",
       "IC": 19,
-      "EC": -108,
+      "EC": 89,
       "CE": 47
     },
     {
@@ -14011,6 +14011,48 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6727764414757216986",
+      "link": null
+    },
+    {
+      "tail": "N254JX",
+      "type": "EMB 135",
+      "location": "BUR",
+      "date": "2026-12-08",
+      "tech": "Vida Curi",
+      "ron": 0,
+      "IC": 0,
+      "EC": 1,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6728169725619818587",
+      "link": null
+    },
+    {
+      "tail": "N253JX",
+      "type": "EMB 135",
+      "location": "BUR",
+      "date": "2026-12-10",
+      "tech": "Vida Curi",
+      "ron": 0,
+      "IC": 1,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6728170415611943463",
+      "link": null
+    },
+    {
+      "tail": "N254JX",
+      "type": "EMB 135",
+      "location": "BUR",
+      "date": "2026-12-10",
+      "tech": "Vida Curi",
+      "ron": 0,
+      "IC": 0,
+      "EC": 1,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6728169725619818587",
       "link": null
     }
   ],
