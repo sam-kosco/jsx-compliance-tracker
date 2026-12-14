@@ -61,6 +61,8 @@ EMAIL_LIST = [
 MONDAY_ONLY_LIST = [
     "Devin.burns@jsx.com",
     "ty.burton@jsx.com",
+    "james.holton@jsx.com",   # added 2026-12-14
+    "ryan.saga@jsx.com",      # added 2026-12-14
 ]
 
 SENDER = "foxtrot.automation@foxtrotaviation.com"
