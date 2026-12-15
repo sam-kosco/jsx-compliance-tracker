@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T18:47:20.203257+00:00",
+  "generated": "2026-12-15T19:47:46.905717+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -14571,20 +14571,6 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6731498838021285888",
-      "link": null
-    },
-    {
-      "tail": "N926JX",
-      "type": "EMB 145",
-      "location": "FXE",
-      "date": "2026-12-14",
-      "tech": "Anioldjy Riche",
-      "ron": 0,
-      "IC": 1,
-      "EC": 0,
-      "CE": 0,
-      "biohazard": 0,
-      "subId": "_6731694596416780951",
       "link": null
     }
   ],
