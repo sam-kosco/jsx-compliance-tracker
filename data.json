@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T09:47:54.593636+00:00",
+  "generated": "2026-12-15T13:47:32.757381+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -65,7 +65,7 @@
       "tail": "N246JX",
       "type": "EMB 145",
       "station": "BUR/SNA",
-      "lastService": "2026-12-13",
+      "lastService": "2026-12-14",
       "lastIC": "2026-11-23",
       "lastEC": "2026-10-24",
       "lastCE": "2026-10-11",
@@ -413,11 +413,11 @@
       "tail": "N926JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-11-09",
-      "lastIC": "2026-11-09",
+      "lastService": "2026-12-14",
+      "lastIC": "2026-12-14",
       "lastEC": "2026-11-09",
       "lastCE": "2026-10-12",
-      "IC": -6,
+      "IC": 29,
       "EC": 54,
       "CE": 26
     },
@@ -509,7 +509,7 @@
       "tail": "N940JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-12-13",
+      "lastService": "2026-12-14",
       "lastIC": "2026-12-05",
       "lastEC": "2026-09-21",
       "lastCE": "2026-10-19",
@@ -14529,6 +14529,48 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6731369685755470125",
+      "link": null
+    },
+    {
+      "tail": "N926JX",
+      "type": "EMB 145",
+      "location": "FXE",
+      "date": "2026-12-14",
+      "tech": "Anioldjy Riche",
+      "ron": 0,
+      "IC": 1,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6731497838028715566",
+      "link": null
+    },
+    {
+      "tail": "N246JX",
+      "type": "EMB 145",
+      "location": "FXE",
+      "date": "2026-12-14",
+      "tech": "Anioldjy Riche",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6731498318026883877",
+      "link": null
+    },
+    {
+      "tail": "N940JX",
+      "type": "EMB 145",
+      "location": "FXE",
+      "date": "2026-12-14",
+      "tech": "Anioldjy Riche",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6731498838021285888",
       "link": null
     }
   ],
