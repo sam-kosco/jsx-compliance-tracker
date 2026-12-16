@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:47:49.538689+00:00",
+  "generated": "2026-12-16T05:48:10.939278+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -401,7 +401,7 @@
       "tail": "N922JX",
       "type": "EMB 145",
       "station": "BUR",
-      "lastService": "2026-12-14",
+      "lastService": "2026-12-15",
       "lastIC": "2026-12-13",
       "lastEC": "2026-10-27",
       "lastCE": "2026-10-17",
@@ -497,13 +497,13 @@
       "tail": "N937JX",
       "type": "EMB 145",
       "station": "FXE",
-      "lastService": "2026-12-14",
-      "lastIC": "2026-11-13",
+      "lastService": "2026-12-15",
+      "lastIC": "2026-12-15",
       "lastEC": "2026-11-13",
-      "lastCE": "2026-09-24",
-      "IC": -3,
+      "lastCE": "2026-12-15",
+      "IC": 29,
       "EC": 57,
-      "CE": 7
+      "CE": 89
     },
     {
       "tail": "N940JX",
@@ -641,7 +641,7 @@
       "tail": "N959JX",
       "type": "EMB 145",
       "station": "HPN",
-      "lastService": "2026-12-09",
+      "lastService": "2026-12-15",
       "lastIC": "2026-12-09",
       "lastEC": "2026-11-09",
       "lastCE": "2026-09-25",
@@ -14585,6 +14585,48 @@
       "CE": 1,
       "biohazard": 0,
       "subId": "_6731925088711034262",
+      "link": null
+    },
+    {
+      "tail": "N922JX",
+      "type": "EMB 145",
+      "location": "HPN",
+      "date": "2026-12-15",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6732064824752111741",
+      "link": null
+    },
+    {
+      "tail": "N959JX",
+      "type": "EMB 145",
+      "location": "HPN",
+      "date": "2026-12-15",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6732065814754190179",
+      "link": null
+    },
+    {
+      "tail": "N937JX",
+      "type": "EMB 145",
+      "location": "HPN",
+      "date": "2026-12-15",
+      "tech": "Karla Gattorno Machado",
+      "ron": 0,
+      "IC": 1,
+      "EC": 0,
+      "CE": 1,
+      "biohazard": 0,
+      "subId": "_6732066834758233374",
       "link": null
     }
   ],
