@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:48:02.972349+00:00",
+  "generated": "2026-12-19T09:47:41.325209+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -197,12 +197,12 @@
       "tail": "N263JX",
       "type": "EMB 135",
       "station": "BUR/SNA",
-      "lastService": "2026-12-07",
+      "lastService": "2026-12-18",
       "lastIC": "2026-11-24",
-      "lastEC": "2026-06-27",
+      "lastEC": "2026-12-18",
       "lastCE": "2026-12-07",
       "IC": 5,
-      "EC": -85,
+      "EC": 89,
       "CE": 78
     },
     {
@@ -401,7 +401,7 @@
       "tail": "N922JX",
       "type": "EMB 145",
       "station": "BUR",
-      "lastService": "2026-12-15",
+      "lastService": "2026-12-18",
       "lastIC": "2026-12-13",
       "lastEC": "2026-10-27",
       "lastCE": "2026-10-17",
@@ -653,7 +653,7 @@
       "tail": "N960JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-12-16",
+      "lastService": "2026-12-18",
       "lastIC": "2026-12-14",
       "lastEC": "2026-10-19",
       "lastCE": "2026-09-15",
@@ -14907,6 +14907,48 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6734541014759283543",
+      "link": null
+    },
+    {
+      "tail": "N263JX",
+      "type": "EMB 135",
+      "location": "LAS",
+      "date": "2026-12-18",
+      "tech": "Krissy Goodson",
+      "ron": 0,
+      "IC": 0,
+      "EC": 1,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6734802215911814184",
+      "link": null
+    },
+    {
+      "tail": "N922JX",
+      "type": "EMB 145",
+      "location": "HPN",
+      "date": "2026-12-18",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6734826924759599689",
+      "link": null
+    },
+    {
+      "tail": "N960JX",
+      "type": "EMB 145",
+      "location": "HPN",
+      "date": "2026-12-18",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6734827675755230213",
       "link": null
     }
   ],
