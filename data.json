@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T01:48:13.383045+00:00",
+  "generated": "2026-12-19T02:48:02.972349+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -557,7 +557,7 @@
       "tail": "N950JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-11-25",
+      "lastService": "2026-12-17",
       "lastIC": "2026-11-25",
       "lastEC": "2026-11-25",
       "lastCE": "2026-10-11",
@@ -14893,6 +14893,20 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6734532774754043100",
+      "link": null
+    },
+    {
+      "tail": "N950JX",
+      "type": "EMB 145",
+      "location": "TEB",
+      "date": "2026-12-17",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6734541014759283543",
       "link": null
     }
   ],
