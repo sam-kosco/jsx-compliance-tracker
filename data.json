@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T03:47:38.017342+00:00",
+  "generated": "2026-12-20T09:47:40.785000+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -305,7 +305,7 @@
       "tail": "N912JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-12-06",
+      "lastService": "2026-12-19",
       "lastIC": "2026-11-07",
       "lastEC": "2026-10-06",
       "lastCE": "2026-09-12",
@@ -461,7 +461,7 @@
       "tail": "N933JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-11-10",
+      "lastService": "2026-12-19",
       "lastIC": "2026-11-09",
       "lastEC": "2026-07-06",
       "lastCE": "2026-11-10",
@@ -656,10 +656,10 @@
       "lastService": "2026-12-19",
       "lastIC": "2026-12-14",
       "lastEC": "2026-10-19",
-      "lastCE": "2026-09-15",
+      "lastCE": "2026-12-19",
       "IC": 24,
       "EC": 28,
-      "CE": -6
+      "CE": 89
     },
     {
       "tail": "N961JX",
@@ -15187,6 +15187,48 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6735446671228314332",
+      "link": null
+    },
+    {
+      "tail": "N912JX",
+      "type": "EMB 145",
+      "location": "HPN",
+      "date": "2026-12-19",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6735674585755651733",
+      "link": null
+    },
+    {
+      "tail": "N960JX",
+      "type": "EMB 145",
+      "location": "HPN",
+      "date": "2026-12-19",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 1,
+      "biohazard": 0,
+      "subId": "_6735449321221046452",
+      "link": null
+    },
+    {
+      "tail": "N933JX",
+      "type": "EMB 145",
+      "location": "TEB",
+      "date": "2026-12-19",
+      "tech": "Karla Gattorno Machado",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6735680215755653057",
       "link": null
     }
   ],
