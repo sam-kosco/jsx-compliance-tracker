@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T02:48:15.455961+00:00",
+  "generated": "2026-12-22T06:47:42.335123+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -65,7 +65,7 @@
       "tail": "N246JX",
       "type": "EMB 145",
       "station": "BUR/SNA",
-      "lastService": "2026-12-20",
+      "lastService": "2026-12-21",
       "lastIC": "2026-11-23",
       "lastEC": "2026-10-24",
       "lastCE": "2026-10-11",
@@ -569,7 +569,7 @@
       "tail": "N952JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-12-05",
+      "lastService": "2026-12-21",
       "lastIC": "2026-11-13",
       "lastEC": "2026-09-29",
       "lastCE": "2026-10-14",
@@ -689,7 +689,7 @@
       "tail": "N963JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-12-18",
+      "lastService": "2026-12-21",
       "lastIC": "2026-12-14",
       "lastEC": "2026-10-20",
       "lastCE": "2026-12-14",
@@ -15425,6 +15425,48 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6737162424756790387",
+      "link": null
+    },
+    {
+      "tail": "N246JX",
+      "type": "EMB 145",
+      "location": "FXE",
+      "date": "2026-12-21",
+      "tech": "Anioldjy Riche",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6737307156411027863",
+      "link": null
+    },
+    {
+      "tail": "N952JX",
+      "type": "EMB 145",
+      "location": "FXE",
+      "date": "2026-12-21",
+      "tech": "Anioldjy Riche",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6737307726418384417",
+      "link": null
+    },
+    {
+      "tail": "N963JX",
+      "type": "EMB 145",
+      "location": "FXE",
+      "date": "2026-12-21",
+      "tech": "Anioldjy Riche",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6737309047413001263",
       "link": null
     }
   ],
