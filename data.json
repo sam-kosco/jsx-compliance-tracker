@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T04:47:27.601253+00:00",
+  "generated": "2026-12-23T08:47:35.311429+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -269,12 +269,12 @@
       "tail": "N402JX",
       "type": "ATR",
       "station": "",
-      "lastService": "2026-12-15",
+      "lastService": "2026-12-22",
       "lastIC": "2026-12-15",
-      "lastEC": "2026-11-17",
+      "lastEC": "2026-12-22",
       "lastCE": "2026-10-20",
       "IC": 22,
-      "EC": 54,
+      "EC": 89,
       "CE": 26
     },
     {
@@ -15551,6 +15551,20 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6738103261611832924",
+      "link": null
+    },
+    {
+      "tail": "N402JX",
+      "type": "ATR",
+      "location": "LAS",
+      "date": "2026-12-22",
+      "tech": "Krissy Goodson",
+      "ron": 0,
+      "IC": 0,
+      "EC": 1,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6738212864819821691",
       "link": null
     }
   ],
