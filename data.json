@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T07:47:50.066426+00:00",
+  "generated": "2026-12-24T17:48:09.103010+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -689,7 +689,7 @@
       "tail": "N963JX",
       "type": "EMB 145",
       "station": "DAL",
-      "lastService": "2026-12-22",
+      "lastService": "2026-12-23",
       "lastIC": "2026-12-14",
       "lastEC": "2026-10-20",
       "lastCE": "2026-12-14",
@@ -15761,6 +15761,20 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6739058874318020030",
+      "link": null
+    },
+    {
+      "tail": "N963JX",
+      "type": "EMB 145",
+      "location": "FXE",
+      "date": "2026-12-23",
+      "tech": "Anioldjy Riche",
+      "ron": 1,
+      "IC": 0,
+      "EC": 0,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6739434237411816426",
       "link": null
     }
   ],
