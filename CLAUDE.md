@@ -150,7 +150,8 @@ Distro membership for `jsx.requests@foxtrotaviation.com` is managed in Microsoft
 > **Exception (Sam, 2026-12-03): on Mondays** (Eastern, same clock as
 > `report_date`) the send also includes the JSX client contacts in
 > `MONDAY_ONLY_LIST` — Devin Burns, Ty Burton, James Holton and Ryan Saga
-> (the latter two added 2026-12-14). `RECIPIENTS_OVERRIDE`
+> (the latter two added 2026-12-14), plus Wylie Stemple (Foxtrot RM who
+> only wants the weekly send, 2026-12-28). `RECIPIENTS_OVERRIDE`
 > bypasses both lists. Fired by
 > the platform dispatcher at **9:09 AM ET daily** (Monitoring/
 > schedules.json; no native cron). The workflow deliberately does NOT

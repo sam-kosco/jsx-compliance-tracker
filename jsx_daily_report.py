@@ -63,6 +63,7 @@ MONDAY_ONLY_LIST = [
     "ty.burton@jsx.com",
     "james.holton@jsx.com",   # added 2026-12-14
     "ryan.saga@jsx.com",      # added 2026-12-14
+    "wylie.stemple@foxtrotaviation.com",  # Foxtrot RM, weekly only (2026-12-28)
 ]
 
 SENDER = "foxtrot.automation@foxtrotaviation.com"
