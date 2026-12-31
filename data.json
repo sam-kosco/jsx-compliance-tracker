@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T00:47:27.712866+00:00",
+  "generated": "2026-12-31T02:48:13.024949+00:00",
   "planes": [
     {
       "tail": "N241JX",
@@ -16475,6 +16475,20 @@
       "CE": 0,
       "biohazard": 0,
       "subId": "_6744839987411664456",
+      "link": null
+    },
+    {
+      "tail": "N402JX",
+      "type": "ATR",
+      "location": "BUR",
+      "date": "2026-12-21",
+      "tech": "Vida Curi",
+      "ron": 0,
+      "IC": 0,
+      "EC": 1,
+      "CE": 0,
+      "biohazard": 0,
+      "subId": "_6744917006236904655",
       "link": null
     }
   ],
